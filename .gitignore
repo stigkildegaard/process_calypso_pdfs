@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+venv/
+# Compiled Python files
+__pycache__/
+*.pyc
+# Editor-specific files
+.vscode/
+# Distributable created using pyinstaller
+build/
+dist/

@@ -1,0 +1,14 @@
+# Core Python libraries (no pip install needed)
+# sys, os, re, pathlib are part of the standard library
+
+# Data and file processing
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+pdfminer.six>=20221105
+
+# Plotting and visualization
+matplotlib>=3.8.0
+
+# GUI (Tkinter is part of the standard library)
+# tkinter, scrolledtext are included in Python's standard library
