@@ -26,7 +26,7 @@ root = tk.Tk()
 root.title("CALYPSO PDF Processor")
 
 #Initial window size
-root.geometry("800x400") 
+root.geometry("1024x1024") 
 root.grid_propagate(False) #Allow widgets to control window size
 
 # Input boxes

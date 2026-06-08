@@ -364,7 +364,7 @@ def process_CALYPSO_pdfs(inputfolder, outputfolder, results_name):
     # Ectract data
     data, output_message = extract_measurements_from_CALYPSO_files(inputfolder)
 
-    if data != None:
+    if data is not None:
         # Export to Excel file
         Excel_filename = os.path.join(outputfolder, results_name+'.xlsx')
         output_message.append("Writing data to "+Excel_filename+"\n")
@@ -376,7 +376,8 @@ def process_CALYPSO_pdfs(inputfolder, outputfolder, results_name):
         pdf_filename = os.path.join(outputfolder, results_name+'.pdf')
         output_message.append("Writing "+pdf_filename+"\n")
         fig_handle = plot_relative_deviations(data)
-        save_matplotlib_figs_to_pdf(pdf_filename, [1]) 
+        save_matplotlib_figs_to_pdf(pdf_filename, [fig_handle.number])
+        plt.close(fig_handle)
 
     output_message.append("Done\n")
     return "".join(output_message)
